@@ -1,11 +1,12 @@
 {
   "name": "opencode-copy-message",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copy messages from the opencode TUI: last message, any message, transcript popup, or external editor",
   "type": "module",
   "main": "copy-message.ts",
   "exports": {
-    ".": "./copy-message.ts"
+    ".": "./copy-message.ts",
+    "./tui": "./copy-message.ts"
   },
   "files": [
     "copy-message.ts"

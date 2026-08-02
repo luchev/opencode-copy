@@ -33,12 +33,33 @@ Every command is available both from a keybind and from the command palette
 
 ### From npm
 
+Fetch the package into opencode's plugin cache:
+
 ```sh
 opencode plugin opencode-copy-message --global
 ```
 
-This installs the package and adds it to your global `tui.json`. Restart
-opencode.
+The command also registers the package in `opencode.jsonc` (the server plugin
+list). This plugin is TUI-only, so remove that line again and add the spec to
+your global `tui.json` instead:
+
+```json
+{
+  "plugin": [
+    ["opencode-copy-message", {
+      "editor": "nvim",
+      "keybinds": {
+        "copy-message": "<leader>o",
+        "copy-message.nvim": "<leader>v",
+        "copy-message.popup": "<leader>p",
+        "copy-message.mouse": "<leader>m"
+      }
+    }]
+  ]
+}
+```
+
+Restart opencode.
 
 ### From a local checkout
 
