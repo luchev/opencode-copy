@@ -1,0 +1,31 @@
+{
+  "name": "opencode-copy-message",
+  "version": "0.1.0",
+  "description": "Copy messages from the opencode TUI: last message, any message, transcript popup, or external editor",
+  "type": "module",
+  "main": "copy-message.ts",
+  "exports": {
+    ".": "./copy-message.ts"
+  },
+  "files": [
+    "copy-message.ts"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "copy",
+    "clipboard",
+    "transcript"
+  ],
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.18.10",
+    "@opentui/core": "^0.4.5",
+    "@opentui/solid": "^0.4.5"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@opentui/keymap": "^0.4.5",
+    "@types/bun": "^1.3.14"
+  }
+}
