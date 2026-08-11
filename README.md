@@ -1,4 +1,4 @@
-# opencode-copy-message
+# OpenCode copy message
 
 Copy anything out of the [opencode](https://opencode.ai) TUI — any single
 message, the last assistant message, or the whole session transcript — without
